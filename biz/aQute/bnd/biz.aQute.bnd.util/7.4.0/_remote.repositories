@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 10:00:25 CET 2026
+biz.aQute.bnd.util-7.4.0-sources.jar>central=
+biz.aQute.bnd.util-7.4.0.jar>central=
+biz.aQute.bnd.util-7.4.0.pom>central=

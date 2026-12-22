@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 10:00:27 CET 2026
+org.apache.felix.gogo.runtime-1.2.0-sources.jar>central=
+org.apache.felix.gogo.runtime-1.2.0.jar>central=
+org.apache.felix.gogo.runtime-1.2.0.pom>central=

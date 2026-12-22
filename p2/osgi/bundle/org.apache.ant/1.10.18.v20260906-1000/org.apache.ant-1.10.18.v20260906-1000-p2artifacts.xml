@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.ant' version='1.10.18.v20260906-1000'>
+    <properties size='8'>
+      <property name='maven-wrapped-groupId' value='org.eclipse.orbit'/>
+      <property name='maven-wrapped-artifactId' value='ant'/>
+      <property name='maven-wrapped-version' value='1.10.18'/>
+      <property name='maven-wrapped-classifier' value=''/>
+      <property name='download.size' value='3600149'/>
+      <property name='artifact.size' value='3600149'/>
+      <property name='download.checksum.sha-512' value='6d1d0e48af584f60a6b04b7630f3778c098261812f40411e9ef033934e73d2c94273d83cc486c9399a6cf96b1463e6ae73303ff1bc6e89ca2bfe1cbbe2cfbad3'/>
+      <property name='download.checksum.sha-256' value='cbf2aa09c14441d2ddea7096f60b738b3aee7f08fbf98f5f91e2ca48b08fff4a'/>
+    </properties>
+  </artifact>
+</artifacts>

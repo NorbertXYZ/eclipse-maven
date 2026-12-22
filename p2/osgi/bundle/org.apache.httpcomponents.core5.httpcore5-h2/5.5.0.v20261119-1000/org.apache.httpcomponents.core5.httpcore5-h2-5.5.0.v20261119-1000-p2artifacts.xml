@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.core5.httpcore5-h2' version='5.5.0.v20261119-1000'>
+    <properties size='8'>
+      <property name='maven-wrapped-groupId' value='org.apache.httpcomponents.core5'/>
+      <property name='maven-wrapped-artifactId' value='httpcore5-h2'/>
+      <property name='maven-wrapped-version' value='5.5'/>
+      <property name='maven-wrapped-classifier' value=''/>
+      <property name='download.size' value='306010'/>
+      <property name='artifact.size' value='306010'/>
+      <property name='download.checksum.sha-512' value='619a1fe9dbd774572aa75d6d3fd431133d33927f7df3cf2afb5e25503f1f51c701a60add580168380b23d57afb7f415b7f6493588b81da9dcabf13ad46e00b38'/>
+      <property name='download.checksum.sha-256' value='d0592908098678c9ebbd102c06e9af49302f3a9e201ef75b4827c9cc5cd13c4e'/>
+    </properties>
+  </artifact>
+</artifacts>

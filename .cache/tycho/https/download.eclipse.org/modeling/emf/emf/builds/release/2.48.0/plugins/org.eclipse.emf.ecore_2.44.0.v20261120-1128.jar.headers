@@ -1,0 +1,13 @@
+FILE-LAST_UPDATED=1797930299376
+HTTP_RESPONSE_CODE=200
+\:status=200
+accept-ranges=bytes
+cache-control=private, max-age\=8m, no-transform
+content-length=1403006
+content-security-policy=frame-ancestors 'self'
+content-type=application/java-archive
+date=Tue, 22 Dec 2026 09\:05\:30 GMT
+etag="15687e-6611596ffb4a0"
+last-modified=Wed, 25 Nov 2026 08\:26\:55 GMT
+server=nginx
+strict-transport-security=max-age\=63072000; includeSubDomains; preload

@@ -1,7 +1,7 @@
 #NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
-#Thu Sep 10 11:17:23 CEST 2026
-https\://repo.eclipse.org/content/repositories/cbi-maven2/.lastUpdated=1789031843506
+#Tue Dec 22 10:12:00 CET 2026
+https\://repo.eclipse.org/content/repositories/cbi-maven2/.lastUpdated=1797930720434
 https\://repo.eclipse.org/content/repositories/eclipse-maven2-snapshots/.error=
-https\://repo.eclipse.org/content/repositories/eclipse-maven2-snapshots/.lastUpdated=1789031843224
+https\://repo.eclipse.org/content/repositories/eclipse-maven2-snapshots/.lastUpdated=1797930720155
 https\://repo.eclipse.org/content/repositories/tycho-maven2-snapshots/.error=
-https\://repo.eclipse.org/content/repositories/tycho-maven2-snapshots/.lastUpdated=1789031843087
+https\://repo.eclipse.org/content/repositories/tycho-maven2-snapshots/.lastUpdated=1797930720037

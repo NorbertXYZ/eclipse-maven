@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 09:58:06 CET 2026
+org.eclipse.equinox.common-3.20.400.jar>eclipse-cbi=
+org.eclipse.equinox.common-3.20.400.pom>central=

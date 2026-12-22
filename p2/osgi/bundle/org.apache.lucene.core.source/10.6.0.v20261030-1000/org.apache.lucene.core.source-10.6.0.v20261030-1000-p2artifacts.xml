@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.lucene.core.source' version='10.6.0.v20261030-1000'>
+    <properties size='10'>
+      <property name='maven-groupId' value='org.apache.lucene'/>
+      <property name='maven-artifactId' value='lucene-core'/>
+      <property name='maven-version' value='10.6.0'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-repository' value='eclipse.maven.central.mirror'/>
+      <property name='maven-type' value='jar'/>
+      <property name='download.size' value='3408886'/>
+      <property name='artifact.size' value='3408886'/>
+      <property name='download.checksum.sha-512' value='a1d6dac2275e80fab3f4e865df2fb1cbf99087ee223757383e2e4368974782179cba95fcd3e815532ef7a2e467312d3a25639e3dbdf006239dd03f75c45b65b6'/>
+      <property name='download.checksum.sha-256' value='c271da876bdb94ffaba727d0cf0dc4775b1293d3caf65b77b0763988801a29cf'/>
+    </properties>
+  </artifact>
+</artifacts>

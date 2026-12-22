@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 10:00:18 CET 2026
+jetty-ee8-nested-12.1.15-sources.jar>central=
+jetty-ee8-nested-12.1.15.jar>central=
+jetty-ee8-nested-12.1.15.pom>central=

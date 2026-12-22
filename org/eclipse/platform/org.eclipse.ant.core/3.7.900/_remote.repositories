@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 09:59:21 CET 2026
+org.eclipse.ant.core-3.7.900.jar>eclipse-cbi=
+org.eclipse.ant.core-3.7.900.pom>eclipse-cbi=

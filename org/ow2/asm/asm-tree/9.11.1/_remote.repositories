@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 10:00:22 CET 2026
+asm-tree-9.11.1-sources.jar>central=
+asm-tree-9.11.1.jar>central=
+asm-tree-9.11.1.pom>central=

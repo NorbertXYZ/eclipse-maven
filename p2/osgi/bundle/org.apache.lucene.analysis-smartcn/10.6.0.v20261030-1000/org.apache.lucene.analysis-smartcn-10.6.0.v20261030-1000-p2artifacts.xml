@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.lucene.analysis-smartcn' version='10.6.0.v20261030-1000'>
+    <properties size='8'>
+      <property name='maven-wrapped-groupId' value='org.apache.lucene'/>
+      <property name='maven-wrapped-artifactId' value='lucene-analysis-smartcn'/>
+      <property name='maven-wrapped-version' value='10.6.0'/>
+      <property name='maven-wrapped-classifier' value=''/>
+      <property name='download.size' value='3611105'/>
+      <property name='artifact.size' value='3611105'/>
+      <property name='download.checksum.sha-512' value='47b35ba5526e80866bd20ed2e18b462a7ae26232e0926fa48ef6dce6ec3c55cd26ba09dea198328d231d13e06f83965965674ab3cb294ee616aea5b91c3656d5'/>
+      <property name='download.checksum.sha-256' value='cfbe1dfac4633081b6347cae426453911d8fe7e7200fde7006e95ad2f00485ac'/>
+    </properties>
+  </artifact>
+</artifacts>

@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Dec 22 09:59:46 CET 2026
+org.eclipse.pde.ui-3.16.500.jar>eclipse-cbi=
+org.eclipse.pde.ui-3.16.500.pom>eclipse-cbi=

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.lucene.analysis-smartcn.source' version='10.6.0.v20261030-1000'>
+    <properties size='10'>
+      <property name='maven-groupId' value='org.apache.lucene'/>
+      <property name='maven-artifactId' value='lucene-analysis-smartcn'/>
+      <property name='maven-version' value='10.6.0'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-repository' value='eclipse.maven.central.mirror'/>
+      <property name='maven-type' value='jar'/>
+      <property name='download.size' value='61223'/>
+      <property name='artifact.size' value='61223'/>
+      <property name='download.checksum.sha-512' value='b28bdbf0752ecf3e4fb55d0c65182d6a017e2b5ec4b77c5385c8494065bb4009a51d333a079398def57547b95083fd77108b955510bae0ee56a1893848ec177c'/>
+      <property name='download.checksum.sha-256' value='024add78f3208c986dbdab2d5388524c0acf8999469f89c2cdfe752e5a8e9d23'/>
+    </properties>
+  </artifact>
+</artifacts>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.core5.httpcore5-h2.source' version='5.5.0.v20261119-1000'>
+    <properties size='10'>
+      <property name='maven-groupId' value='org.apache.httpcomponents.core5'/>
+      <property name='maven-artifactId' value='httpcore5-h2'/>
+      <property name='maven-version' value='5.5'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-repository' value='eclipse.maven.central.mirror'/>
+      <property name='maven-type' value='jar'/>
+      <property name='download.size' value='234768'/>
+      <property name='artifact.size' value='234768'/>
+      <property name='download.checksum.sha-512' value='9e810bf2dd22daef7aa00f5634670a8db2dece7c2ffe13eac8ca73347a535513ddd2cbb9cce8f0bdc1c0b86d11441fa1af74807c687f7f86a12d5a53176e593f'/>
+      <property name='download.checksum.sha-256' value='d29674952cc999f9f475b50fa2b62a4aeb1b14ec99715aac2669357ae9270ec2'/>
+    </properties>
+  </artifact>
+</artifacts>

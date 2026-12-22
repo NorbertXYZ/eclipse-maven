@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.eclipse.emf.databinding.source' version='1.11.0.v20260909-1131'>
+    <properties size='9'>
+      <property name='artifact.size' value='62240'/>
+      <property name='download.size' value='62240'/>
+      <property name='maven-groupId' value='org.eclipse.emf'/>
+      <property name='maven-artifactId' value='org.eclipse.emf.databinding'/>
+      <property name='maven-version' value='1.11.0-SNAPSHOT'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-type' value='java-source'/>
+      <property name='download.checksum.sha-512' value='bb0643ad2cdf9d2161e59b7c8fe1375b7119c62c2f9d9457e5d29e06083c9f886ce73155b3102c819a570c21ec4d61db02c277b6d2b4a4675820c36fa1a1b5fb'/>
+      <property name='download.checksum.sha-256' value='20a136e802b42e2abd84163d4497357794cf53c31b7a553669b47394972e427a'/>
+    </properties>
+  </artifact>
+</artifacts>

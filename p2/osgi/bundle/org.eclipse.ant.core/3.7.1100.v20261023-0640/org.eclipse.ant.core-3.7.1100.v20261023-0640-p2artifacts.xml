@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.eclipse.ant.core' version='3.7.1100.v20261023-0640'>
+    <properties size='9'>
+      <property name='artifact.size' value='112787'/>
+      <property name='download.size' value='112787'/>
+      <property name='maven-groupId' value='org.eclipse.platform'/>
+      <property name='maven-artifactId' value='org.eclipse.ant.core'/>
+      <property name='maven-version' value='3.7.1100-SNAPSHOT'/>
+      <property name='maven-type' value='eclipse-plugin'/>
+      <property name='download.stats' value='org.eclipse.ant.core/3.7.1100.v20261023-0640'/>
+      <property name='download.checksum.sha-512' value='87eea9fbc2fd57e2653a43c621cfa58da76375b4517f5fe67c0755617a50bff90a0bf8cc41910acabb45d5e1c40c0ab8645c9394cebf00202d19f7523e4867fa'/>
+      <property name='download.checksum.sha-256' value='97158a21558e490f76faaa9593805ca009d531c10995c3234e0e272abbc5b803'/>
+    </properties>
+  </artifact>
+</artifacts>

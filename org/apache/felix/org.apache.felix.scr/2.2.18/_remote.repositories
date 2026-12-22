@@ -1,7 +1,4 @@
 #NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
-#Thu Sep 10 11:09:33 CEST 2026
-org.apache.felix.scr-2.2.18-sources.jar>central=
-org.apache.felix.scr-2.2.18.jar>central=
+#Tue Dec 22 09:57:12 CET 2026
 org.apache.felix.scr-2.2.18.jar>eclipse-cbi=
-org.apache.felix.scr-2.2.18.pom>central=
 org.apache.felix.scr-2.2.18.pom>eclipse-cbi=

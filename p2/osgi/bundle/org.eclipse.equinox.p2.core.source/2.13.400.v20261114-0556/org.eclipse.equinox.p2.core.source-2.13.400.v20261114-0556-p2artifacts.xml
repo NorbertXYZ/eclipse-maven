@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.core.source' version='2.13.400.v20261114-0556'>
+    <properties size='10'>
+      <property name='artifact.size' value='68958'/>
+      <property name='download.size' value='68958'/>
+      <property name='maven-groupId' value='org.eclipse.platform'/>
+      <property name='maven-artifactId' value='org.eclipse.equinox.p2.core'/>
+      <property name='maven-version' value='2.13.400-SNAPSHOT'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-type' value='java-source'/>
+      <property name='download.stats' value='org.eclipse.equinox.p2.core.source/2.13.400.v20261114-0556'/>
+      <property name='download.checksum.sha-512' value='a1e93ad7f1472407223df3b10f950cf9ccfc8dd82071573c8267b22db673d6176f9dc9122c2ccb08ac8aa33182620ddeba09748a497faae3d11b026184057343'/>
+      <property name='download.checksum.sha-256' value='b5c18796be40e2564b53211d07b68b490fd62805ef37cab79e9b16080c0e68d3'/>
+    </properties>
+  </artifact>
+</artifacts>

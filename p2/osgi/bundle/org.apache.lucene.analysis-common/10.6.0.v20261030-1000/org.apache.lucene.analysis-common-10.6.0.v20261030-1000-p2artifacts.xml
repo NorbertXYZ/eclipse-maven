@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.apache.lucene.analysis-common' version='10.6.0.v20261030-1000'>
+    <properties size='8'>
+      <property name='maven-wrapped-groupId' value='org.apache.lucene'/>
+      <property name='maven-wrapped-artifactId' value='lucene-analysis-common'/>
+      <property name='maven-wrapped-version' value='10.6.0'/>
+      <property name='maven-wrapped-classifier' value=''/>
+      <property name='download.size' value='1856619'/>
+      <property name='artifact.size' value='1856619'/>
+      <property name='download.checksum.sha-512' value='b7b85e6ffc4aa1223c98dde0cedc8f0cea08e3474b80ac1e37cda6e04d8c6ca88f5a951438e28d865fecdf1ad3e4099dc83b7131f4607852dc2f977f0a56bd8c'/>
+      <property name='download.checksum.sha-256' value='cb4df34bce5c365651451850cdf09916e750e6e370c6feb58346c27d4f751d60'/>
+    </properties>
+  </artifact>
+</artifacts>
